@@ -38,7 +38,7 @@
      <method name="GetConfig">
           <arg type="s" name="addon" direction="in" />
           <arg type="s" name="name" direction="in" />
-          <arg type="va(sa(sssva{sv}))" name="arg" direction="out" />
+          <arg type="v" name="arg" direction="out" />
           <annotation name="org.qtproject.QtDBus.QtTypeName.Out0" value="QDBusVariant"/>
      </method>
      <method name="SetConfig">
